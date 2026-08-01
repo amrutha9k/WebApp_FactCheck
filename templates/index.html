@@ -1,0 +1,50 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimodal Fake News Corrector</title>
+    <!-- Add some basic styling -->
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: auto; padding: 20px; }
+        form { display: flex; flex-direction: column; gap: 10px; }
+        textarea { height: 80px; }
+        #spinner { display: none; /* Hidden by default */ }
+        #results { display: none; /* Hidden by default */ }
+    </style>
+</head>
+<body>
+    <h1>Multimodal Fake News Corrector</h1>
+    <form id="claim-form">
+        <label for="claim">Enter the claim text:</label>
+        <textarea id="claim" name="claim" required></textarea>
+        
+        <label for="image">Upload an associated image (optional):</label>
+        <input type="file" id="image" name="image" accept="image/*">
+        
+        <button type="submit">Check Claim</button>
+    </form>
+
+    <div id="spinner">
+        <p>Checking... This may take up to 30 seconds</p>
+    </div>
+
+    <div id="results">
+        <h2>Result</h2>
+        <p><strong>Corrected Claim:</strong> <span id="corrected-claim"></span></p>
+        <h3>Explanation:</h3>
+        <p id="explanation"></p>
+        
+        <div id="evidence-image-container" style="display: none;">
+        <h3>Evidence Image from Database:</h3>
+        <img id="evidence-image" src="" alt="Evidence Image" style="max-width: 100%; height: auto;">
+    </div>
+        <h3>Sources:</h3>
+        <ul id="sources-list"></ul>
+    </div>
+
+    <!-- Link our JavaScript file -->
+    <script src="/static/script.js"></script>
+</body>
+</html>

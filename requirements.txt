@@ -1,0 +1,8 @@
+Flask
+torch
+transformers
+accelerate
+sentence-transformers
+Pillow
+numpy
+requests
