@@ -100,7 +100,7 @@ Ensure that the generated `.pkl` filename matches the value of `DB_EMBEDDING_PAT
 Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/amrutha9k/WebApp_FactCheck
 ```
 
 Install dependencies
