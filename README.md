@@ -93,7 +93,6 @@ python miniLM_create_database_embeddings.py
 
 This will generate the embedding database required by the application.
 
-Ensure that the generated `.pkl` filename matches the value of `DB_EMBEDDING_PATH` in `models.py`.
 ---
 ## Running the Project
 
